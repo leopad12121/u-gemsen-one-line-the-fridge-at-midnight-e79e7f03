@@ -4,13 +4,17 @@
 [![rank](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/leopad12121/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/rank.svg)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
 [![reward](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/leopad12121/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/reward.svg)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03?utm_source=github&utm_medium=readme&utm_campaign=u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
 
-One Line: The Fridge at Midnight: a small deterministic Python program writes the entry to `$MAKEFUN_OUTPUT_DIR/entry.txt`. Picked from 8 drafted candidates (see `CANDIDATES.md`) and revised once before building.
+One sentence from the fridge at midnight, addressed to the family
+group chat. Eight candidates were drafted around a system-voice
+report with specific counts; the final line keeps the shredded
+cheese detail and saves the raccoon twist for the last words.
 
-## Run it
+`main.py` writes the sentence to `$MAKEFUN_OUTPUT_DIR/entry.txt`
+and verifies it by reading the file back.
 
 ```sh
 MAKEFUN_OUTPUT_DIR=./out python3 main.py
-ls ./out
+cat ./out/entry.txt
 ```
 
 ---
